@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" fill="none">
+  <defs>
+    <clipPath id="clip">
+      <rect x="0.5" y="0.5" width="839" height="175" rx="12"/>
+    </clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="840" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 20) rotate(25) scale(360 180)">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 165) rotate(-15) scale(340 160)">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="840" height="176" fill="url(#bg)"/>
+    <rect x="0" y="0" width="840" height="176" fill="url(#grid)"/>
+    <rect x="0" y="0" width="840" height="176" fill="url(#g1)"/>
+    <rect x="0" y="0" width="840" height="176" fill="url(#g2)"/>
+
+    <!-- Subtle top pill label -->
+    <rect x="374" y="28" width="92" height="22" rx="11" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="420" y="42.5" text-anchor="middle" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, monospace" font-size="11" font-weight="500">@Seosiju</text>
+
+    <!-- Main centered display headline -->
+    <text x="420" y="102" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.3">Junseon Sim</text>
+
+    <!-- Crisp subtitle -->
+    <text x="420" y="135" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Building tools and workflows for AI coding agents</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="175" rx="12" stroke="#273244" fill="none"/>
+</svg>
