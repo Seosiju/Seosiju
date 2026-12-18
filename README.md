@@ -6,7 +6,8 @@
   </picture>
 </p>
 
-I focus on CLI tools and setups that make working with AI coding agents smoother. Currently maintaining [**my-skills**](https://github.com/Seosiju/my-skills).
+I focus on CLI tools and setups for working with AI coding agents.<br />
+Currently maintaining [**my-skills**](https://github.com/Seosiju/my-skills).
 
 #### Education
 
