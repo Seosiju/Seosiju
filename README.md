@@ -1,13 +1,12 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Junseon Sim" src="./assets/header-light.svg" width="100%" />
-</picture>
+### Hi, I'm Junseon
 
-Building CLI tools and setups for AI coding agents — currently maintaining [**my-skills**](https://github.com/Seosiju/my-skills).
+I build CLI tools and setups for AI coding agents. Currently working on [**my-skills**](https://github.com/Seosiju/my-skills).
 
-**Education** · Konkuk University
-- Incoming M.S. in Industrial Engineering *(Mar 2027)*
-- B.S. in Physics & B.A. in Philosophy *(2022)*
+#### Education
 
-[LinkedIn](https://www.linkedin.com/in/junseon-sim) · [X](https://x.com/itsfelixsim) · [Email](mailto:jssim39@gmail.com)
+- Incoming M.S. in Industrial Engineering, Konkuk University (Mar 2027)
+- B.S. in Physics and B.A. in Philosophy, Konkuk University (2022)
+
+<p>
+  <a href="https://www.linkedin.com/in/junseon-sim" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg" /><img alt="LinkedIn" src="./assets/linkedin-light.svg" width="18" height="18" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://x.com/itsfelixsim" title="X"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/x-dark.svg" /><img alt="X" src="./assets/x-light.svg" width="17" height="17" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="mailto:jssim39@gmail.com" title="Email"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mail-dark.svg" /><img alt="Email" src="./assets/mail-light.svg" width="18" height="18" /></picture></a>&nbsp; <a href="mailto:jssim39@gmail.com">jssim39@gmail.com</a>
+</p>
